@@ -1,10 +1,10 @@
 # syntax = docker/dockerfile:experimental
-ARG RUBY_VERSION=2.7.0
+ARG RUBY_VERSION=3.4.4
 ARG VARIANT=jemalloc-slim
 FROM quay.io/evl.ms/fullstaq-ruby:${RUBY_VERSION}-${VARIANT} as base
 
 ARG NODE_VERSION=14
-ARG BUNDLER_VERSION=2.3.9
+ARG BUNDLER_VERSION=2.6.7
 
 ARG RAILS_ENV=production
 ENV RAILS_ENV=${RAILS_ENV}
